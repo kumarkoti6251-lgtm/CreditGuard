@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "CreditGuard — Explainable AI Underwriting",
+  "short_name": "CreditGuard",
+  "description": "Explainable AI credit underwriting with SHAP attribution, cash-flow scoring, fairness auditing, early-warning alerts, and multilingual financial coaching.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#7A1F2B",
+  "background_color": "#FBF5EC",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

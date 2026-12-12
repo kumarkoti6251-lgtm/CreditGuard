@@ -1,0 +1,6 @@
+{
+  "name": "CreditGuard",
+  "description": "Explainable AI Underwriting & Multilingual Financial Coach for India's underserved borrowers and small lenders.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

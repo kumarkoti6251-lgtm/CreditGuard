@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-sans: "Public Sans", "Noto Sans Devanagari", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-cg-maroon: #7A1F2B;
+  --color-cg-maroon-hover: #641822;
+  --color-cg-saffron: #E8A33D;
+  --color-cg-ivory: #FBF5EC;
+  --color-cg-surface: #F5EDE0;
+  --color-cg-border: #EAE0D2;
+  --color-cg-ink: #241612;
+  --color-cg-muted: #6E5850;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FBF5EC;
+    color: #241612;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  input[type="range"] {
+    accent-color: #7A1F2B;
+  }
+}
+
+.cg-card {
+  background-color: #FFFFFF;
+  border: 1px solid #EAE0D2;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(36, 22, 18, 0.04);
+}
+
+.cg-card-hover {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cg-card-hover:hover {
+  border-color: #DACAB6;
+  box-shadow: 0 6px 18px rgba(36, 22, 18, 0.06);
+}
+
+@keyframes cgFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cg-fade-in {
+  animation: cgFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .cg-no-print {
+    display: none !important;
+  }
+  .cg-kfs-sheet {
+    position: static !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+}
